@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spanish Variable Font — Carmen Valverde</title>
+  <meta name="description" content="Tipografía variable con un solo eje que recorre cuatro regiones: andaluza, vasca, castellana y catalana.">
+  <meta name="theme-color" content="#b00000">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1 1'%3E%3Cpath fill='%23b00000' d='M0 0h1v1H0z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="cabecera en-portada" id="cabecera">
+  <nav aria-label="Secciones">
+    <a href="#eje">Eje</a>
+    <a href="#glifos">Glifos</a>
+    <a href="#proyecto">Proyecto</a>
+    <a href="#descargas">Descargar</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- 0 · PORTADA -->
+  <section class="portada" id="inicio">
+    <!-- Una foto por región, en el orden del eje; el script las funde al ritmo de la tipografía -->
+    <div class="fotos" role="img" aria-label="Una fotografía por región: azulejos andaluces, el mar del País Vasco, tomates de Castilla y castells de Cataluña">
+      <img src="assets/portada-andaluza.jpg" alt="">
+      <img src="assets/portada-vasca.jpg" alt="">
+      <img src="assets/portada-castellana.jpg" alt="">
+      <img src="assets/portada-catalana.jpg" alt="">
+    </div>
+    <h1 aria-label="Spanish Variable Type">
+      <span class="gigante" aria-hidden="true">Spanish</span>
+      <span class="apellido" aria-hidden="true">Variable Type</span>
+    </h1>
+  </section>
+
+  <!-- 1 · EJE VARIABLE -->
+  <section class="eje" id="eje">
+    <div class="barra">
+      <div class="leyenda">
+        <strong> 4 estilos regionales:</strong>
+        <p>
+          <button type="button" data-valor="0">Andaluza</button>,
+          <button type="button" data-valor="100">Vasca</button>,
+          <button type="button" data-valor="200">Castellana</button> y
+          <button type="button" data-valor="300">Catalana</button>
+        </p>
+      </div>
+      <div class="control">
+        <label for="regiones">Regiones</label>
+        <input type="range" id="regiones" min="0" max="300" step="1" value="0" aria-valuetext="Andaluza, 0">
+        <output for="regiones" id="valor">0</output>
+      </div>
+    </div>
+    <div class="titular"><span id="muestra" contenteditable="true" role="textbox" aria-multiline="true" aria-label="Texto de muestra editable" spellcheck="false" autocapitalize="characters">This is Spanish Variable Font</span></div>
+  </section>
+
+  <!-- 2 · GLIFOS (las tablas se generan en el script del final) -->
+  <section class="glifos" id="glifos" aria-label="Glifos de las cuatro variantes">
+    <article data-region="0"><h2>Andaluza</h2></article>
+    <article data-region="100"><h2>Vasca</h2></article>
+    <article data-region="200"><h2>Castellana</h2></article>
+    <article data-region="300"><h2>Catalana</h2></article>
+  </section>
+
+  <!-- 3 · PROYECTO -->
+  <section class="proyecto" id="proyecto" aria-label="El proyecto">
+    <div class="izquierda">
+      <div class="ole" role="img" aria-label="¡Olé! en la variante andaluza, ¡gora! en la vasca, ¡vamos! en la castellana y ¡visca! en la catalana">
+        <span style="--r:0">¡Olé!</span>
+        <span style="--r:100">¡Gora!</span>
+        <span style="--r:200">¡Vamos!</span>
+        <span style="--r:300">¡Visca!</span>
+      </div>
+    </div>
+    <div class="derecha">
+      <div class="texto">
+        <p>Spanish Variable Font es un proyecto de diseño tipográfico que busca responder a una pregunta: ¿Es posible reunir la diversidad del legado tipográfico español en una sola familia? Con este proyecto buscamos la solución.</p>
+        <p>El principal reto de este proyecto es evitar las representaciones reduccionistas y estereotipadas que suelen reducir la cultura española a un conjunto limitado de ideas asociadas al sureste de la península y al turismo de playa y chiringuito. Frente a esa visión homogénea, el proyecto plantea una idea, la pluralidad cultural del territorio es un valor y no un obstáculo para construir una identidad común.</p>
+        <p>El resultado es una tipografía que demuestra que se puede representar una España sin caer en una lectura reduccionista de la cultura. El proyecto acepta que Andalucía, País Vasco, Castilla y Cataluña son territorios completamente diferentes pero legítimos dentro de la identidad española. Propongo una forma de expresarlos sin renunciar a la unidad, una tipografía que reconoce la diversidad y, al mismo tiempo, muestra que todos formamos parte de un legado cultural compartido.</p>
+      </div>
+      <img src="assets/boceto-vasca.jpg" width="1388" height="860" alt="Boceto a lápiz del alfabeto de la variante vasca">
+      <div class="descargas" id="descargas">
+        <a href="descargas/articulo-tipografia-espanola.pdf" download>Descargar artículo
+          <svg viewBox="0 0 24 26" aria-hidden="true"><path d="M12 1v19M8.5 16.5 12 20l3.5-3.5M0 25.5h24"/></svg></a>
+        <a href="descargas/Spanish_Variable_Font-VF.ttf" download>Descargar tipografía
+          <svg viewBox="0 0 24 26" aria-hidden="true"><path d="M12 1v19M8.5 16.5 12 20l3.5-3.5M0 25.5h24"/></svg></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>Carmen Valverde</span>
+  <span>© 2026 · Todos los derechos reservados</span>
+  <span>Spanish Variable Font</span>
+</footer>
+
+<script>
+/* ---------- Tablas de glifos ---------- */
+const CONJUNTOS = [
+  ['Caja alta', 9, [...'ABCDEFGHIJKLMNÑOPQRSTUVWXYZ']],
+  ['Números', 10, [...'1234567890']],
+  ['Puntuación y símbolos', 9, [...'.;,´¿?¡!Ç€&*¨']],
+];
+
+const glifos = document.getElementById('glifos');
+
+glifos.querySelectorAll('article').forEach((article) => {
+  article.style.setProperty('--r', article.dataset.region);
+  CONJUNTOS.forEach(([nombre, columnas, signos]) => {
+    const titulo = document.createElement('h3');
+    titulo.textContent = `${nombre} (${signos.length} glifos)`;
+    const tabla = document.createElement('ul');
+    tabla.className = 'tabla';
+    tabla.style.setProperty('--columnas', columnas);
+    signos.forEach((signo) => {
+      const celda = document.createElement('li');
+      const letra = document.createElement('span');
+      letra.textContent = signo;
+      celda.dataset.signo = signo;
+      celda.append(letra);
+      tabla.append(celda);
+    });
+    article.append(titulo, tabla);
+  });
+});
+
+/* ---------- Cabecera ---------- */
+/* Transparente sobre la portada; barra roja al pasarla */
+const cabecera = document.getElementById('cabecera');
+const portada = document.getElementById('inicio');
+const pintarCabecera = () => cabecera.classList.toggle(
+  'en-portada', portada.getBoundingClientRect().bottom > cabecera.offsetHeight + 1);
+addEventListener('scroll', pintarCabecera, { passive: true });
+addEventListener('resize', pintarCabecera);
+pintarCabecera();
+
+/* ---------- Eje de regiones ---------- */
+const NOMBRES = ['Andaluza', 'Vasca', 'Castellana', 'Catalana'];
+const eje = document.getElementById('eje');
+const muestra = document.getElementById('muestra');
+const deslizador = document.getElementById('regiones');
+const valor = document.getElementById('valor');
+const botones = [...eje.querySelectorAll('[data-valor]')];
+const sinMovimiento = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* El 8 cambia de construcción en 150 y 250: justo ahí queda a medio dibujar,
+   así que se salta medio punto hacia la forma siguiente */
+const sinFrontera = (v) => {
+  const frontera = [150, 250].find((f) => Math.abs(v - f) < 0.5);
+  return frontera === undefined ? v : frontera + 0.5;
+};
+
+/* Arranca y frena con suavidad */
+const suavizar = (t) => (t < 0.5 ? 4 * t ** 3 : 1 - (-2 * t + 2) ** 3 / 2);
+
+let posicion = 0;
+let turno = 0; // cambia cada vez que algo interrumpe la animación en curso
+
+function fijar(v) {
+  posicion = v;
+  const entero = Math.round(v);
+  const cercana = Math.round(v / 100);
+  muestra.style.fontVariationSettings = `"REGN" ${sinFrontera(v).toFixed(1)}`;
+  deslizador.value = entero;
+  deslizador.setAttribute('aria-valuetext', `${NOMBRES[cercana]}, ${entero}`);
+  valor.textContent = entero;
+  botones.forEach((b, i) => {
+    b.classList.toggle('activa', i === cercana);
+    b.setAttribute('aria-pressed', i === cercana);
+  });
+}
+
+function animar(destino, ms, miTurno) {
+  return new Promise((listo) => {
+    const origen = posicion;
+    const inicio = performance.now();
+    (function paso(ahora) {
+      if (miTurno !== turno) return listo(false);
+      const t = Math.min(1, Math.max(0, (ahora - inicio) / ms));
+      fijar(origen + (destino - origen) * suavizar(t));
+      if (t < 1) requestAnimationFrame(paso);
+      else listo(true);
+    })(inicio);
+  });
+}
+
+const interrumpir = () => ++turno;
+
+deslizador.addEventListener('input', () => { interrumpir(); fijar(+deslizador.value); });
+eje.addEventListener('pointerdown', interrumpir);
+eje.addEventListener('keydown', interrumpir);
+
+botones.forEach((b) => b.addEventListener('click', () => {
+  const miTurno = interrumpir();
+  const destino = +b.dataset.valor;
+  if (sinMovimiento) fijar(destino);
+  else animar(destino, 400 + Math.abs(destino - posicion) * 3, miTurno);
+}));
+
+fijar(0);
+
+/* ---------- Animación de la portada ---------- */
+/* "Spanish" se queda quieto en cada región y pasa a la vecina: ida y vuelta por el eje */
+const RECORRIDO = [100, 200, 300, 200, 100, 0];
+const PAUSA = 2000;      // ms parado en cada región
+const TRANSICION = 700;  // ms de una región a la siguiente
+const gigante = document.querySelector('.gigante');
+const fotos = [...document.querySelectorAll('.fotos img')];
+/* Mueve a la vez la letra y la foto: cada foto tapa a la anterior al acercarse a su región */
+const formaPortada = (v) => {
+  gigante.style.setProperty('--r', sinFrontera(v));
+  fotos.forEach((foto, i) => { foto.style.opacity = Math.min(1, Math.max(0, v / 100 - i + 1)); });
+};
+formaPortada(RECORRIDO[0]);
+
+function saltar(i) {
+  const origen = RECORRIDO[i];
+  const siguiente = (i + 1) % RECORRIDO.length;
+  const destino = RECORRIDO[siguiente];
+  const inicio = performance.now();
+  requestAnimationFrame(function paso(ahora) {
+    const t = Math.min(1, Math.max(0, (ahora - inicio) / TRANSICION));
+    formaPortada(origen + (destino - origen) * suavizar(t));
+    if (t < 1) requestAnimationFrame(paso);
+    else setTimeout(saltar, PAUSA, siguiente);
+  });
+}
+/* Empieza cuando la fuente y las fotos están cargadas (si una falla, sigue igualmente) */
+if (!sinMovimiento) {
+  Promise.allSettled([document.fonts.ready, ...fotos.map((f) => f.decode())])
+    .then(() => setTimeout(saltar, PAUSA, 0));
+}
+
+/* ---------- Texto editable ---------- */
+const TEXTO_INICIAL = muestra.textContent;
+
+/* Pegar siempre como texto sin formato */
+muestra.addEventListener('paste', (e) => {
+  e.preventDefault();
+  document.execCommand('insertText', false, e.clipboardData.getData('text/plain'));
+});
+
+muestra.addEventListener('blur', () => {
+  if (!muestra.textContent.trim()) muestra.textContent = TEXTO_INICIAL;
+});
+</script>
+</body>
+</html>
